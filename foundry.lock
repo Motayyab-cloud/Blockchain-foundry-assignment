@@ -1,4 +1,10 @@
 {
+  "lib/chainlink-ccip": {
+    "tag": {
+      "name": "contracts-ccip-v2.1.0-beta.0",
+      "rev": "fc1f233a2d4bcba79ff4792443c791bc8647b2d6"
+    }
+  },
   "lib/chainlink": {
     "tag": {
       "name": "v2.76.0",
